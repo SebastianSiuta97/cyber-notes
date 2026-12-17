@@ -1,2 +1,1 @@
 # cyber-notes
-el coman
